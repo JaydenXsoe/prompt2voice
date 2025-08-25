@@ -1,0 +1,39 @@
+# Core
+torch
+torchaudio
+requests
+wget
+TTS
+onnx
+onnxruntime
+numpy
+scipy
+pydub
+soundfile
+librosa
+pandas
+pyyaml
+tqdm
+fastapi
+uvicorn
+
+# Embeddings
+transformers
+sentencepiece
+protobuf
+
+# Speaker embedding (choose one; both listed)
+speechbrain
+resemblyzer
+
+# CLI
+typer
+rich
+
+# Models
+huggingface_hub
+kokoro
+soundfile
+ollama
+accelerate
+sounddevice

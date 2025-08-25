@@ -1,0 +1,33 @@
+# Core
+torch>=2.1.2
+torchaudio==2.1.2
+requests
+TTS==0.21.3
+onnx>=1.16.0
+onnxruntime>=1.18.0
+numpy>=1.26
+scipy>=1.11
+pydub>=0.25.1
+soundfile>=0.12.1
+librosa>=0.10.2
+pandas>=2.2
+pyyaml>=6.0
+tqdm>=4.66
+fastapi>=0.111.0
+uvicorn>=0.30.0
+
+# Embeddings
+transformers>=4.42
+sentencepiece>=0.2.0
+protobuf>=5.27
+
+# Speaker embedding (choose one; both listed)
+speechbrain>=0.5.16
+resemblyzer>=0.1.4
+
+# CLI
+typer>=0.12.3
+rich>=13.7
+
+# Models
+huggingface_hub

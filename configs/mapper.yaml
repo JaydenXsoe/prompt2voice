@@ -1,0 +1,22 @@
+seed: 42
+train:
+  epochs: 10
+  batch_size: 32
+  lr: 1e-4
+  weight_decay: 1e-5
+  val_every: 200
+  save_dir: artifacts
+data:
+  voicebank: data/voicebank.parquet  # from build_voicebank.py
+  # Each row needs: wav_path, speaker_id, text_prompt(optional), embedding (npz or vector columns)
+  min_seconds: 2.0
+model:
+  text_encoder: sentence-transformers/all-MiniLM-L6-v2
+  text_dim: 384
+  spk_dim: 192            # e.g., ECAPA-TDNN xvector size
+  projector_hidden: 512
+  projector_layers: 2
+  dropout: 0.1
+loss:
+  type: l2               # options: l2, cosine
+  lambda_cos: 0.2

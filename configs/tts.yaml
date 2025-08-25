@@ -1,0 +1,13 @@
+backend: xtts         # options: xtts | openvoice | voicecraft
+xtts:
+  repo_id: coqui/XTTS-v2
+  device: cpu
+openvoice:
+  repo_id: myshell-ai/OpenVoiceV2
+  device: cpu
+voicecraft:
+  repo_id: jasonppy/VoiceCraft
+  device: cpu
+audio:
+  sample_rate: 24000
+  dtype: float32
